@@ -1,0 +1,9 @@
+# Core libraries
+numpy<2.0            # needed for compatibility with pandas/numexpr
+pandas==2.2.2        # DataFrame handling
+requests==2.32.3     # For HTTP requests to SCB API
+SQLAlchemy==2.0.32   # Database ORM/connection
+python-dotenv==1.0.1 # To load environment variables from .env
+
+# Testing
+pytest==8.3.2
